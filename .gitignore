@@ -1,0 +1,5 @@
+# Ignore OpenClaw config files containing secrets
+openclaw.json
+credentials/
+*.log
+.env
